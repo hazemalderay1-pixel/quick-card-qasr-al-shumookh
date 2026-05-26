@@ -46,13 +46,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // الإعدادات البصرية الموحدة لكل البطاقات
     const nameStyle = {
-        fontFamily: "Cairo",
-        fontSize: 35,
+        fontFamily: "IBM Plex Sans Arabic",
+        fontSize: 50,
         xPercent: 50,
-        yPercent: 82,
-        color: "#00578F",
+        yPercent: 55,
+        color: "#FFFFFF",
         width: 0,
-        height: 35
+        height: 50
     };
 
     // --- تحميل قوالب البطاقات المربعة ---
@@ -261,7 +261,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // ضبط إعدادات الخط
         let activeFontSize = nameStyle.fontSize;
-        ctx.font = `${activeFontSize}px "${nameStyle.fontFamily}", Cairo, sans-serif`;
+        ctx.font = `bold ${activeFontSize}px "${nameStyle.fontFamily}", Cairo, sans-serif`;
         ctx.textAlign = "center";
         ctx.textBaseline = "middle";
 
@@ -271,7 +271,7 @@ document.addEventListener("DOMContentLoaded", () => {
         
         while (measuredWidth > maxWidth && activeFontSize > 10) {
             activeFontSize -= 2;
-            ctx.font = `${activeFontSize}px "${nameStyle.fontFamily}", Cairo, sans-serif`;
+            ctx.font = `bold ${activeFontSize}px "${nameStyle.fontFamily}", Cairo, sans-serif`;
             measuredWidth = ctx.measureText(displayText).width;
         }
 
